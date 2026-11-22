@@ -4,14 +4,14 @@
 
 Chef::Chef(std::string value) {
     name = value;
-    std::cout << "chef " << name << " konstruktori" << std::endl;
+    std::cout << "Chef " << name << " konstruktori" << std::endl;
 }
 void Chef::makeSalad()  {
-    std::cout << "Chef " << name << " made salad!" << std::endl;
+    std::cout << "Chef " << name << " makes salad" << std::endl;
 }
 void Chef::makeSoup()  {
-    std::cout << "Chef " << name << " made soup!" << std::endl;
+    std::cout << "Chef " << name << " makes soup" << std::endl;
 }
 Chef::~Chef(){
-    std::cout << name << " destruktori" << std::endl;
+    std::cout << "Chef " << name << " destruktori" << std::endl;
 }

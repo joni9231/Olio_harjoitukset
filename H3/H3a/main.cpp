@@ -7,12 +7,14 @@ using namespace std;
 
 int main()
 {
+    {
     Chef newChef ("Gordon Ramsay");
-    ItalianChef anotherChef ("Anthony Bourdain");
-
     newChef.makeSalad();
     newChef.makeSoup();
+    }
+    std::cout <<endl;
 
+    ItalianChef anotherChef ("Anthony Bourdain");
     anotherChef.makeSalad();
     anotherChef.makeSoup();
     anotherChef.makePasta();

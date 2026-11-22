@@ -1,7 +1,6 @@
 #include <iostream>
 #include "dog.h"
 #include "animal.h"
-#include <memory>
 
 using namespace std;
 
