@@ -10,21 +10,23 @@ Car::Car(std::string newBrand, std::string newModel)  {
     model = newModel;
 }
 
-void Car::setEngine(int hp, double dp)  {
-    objEngine.setHorsepower(hp);
-    objEngine.setDisplacement(dp);
+Car::Car() {}
+
+void Car::setEngine()  {
+    objEngine.setHorsepower(150);
+    objEngine.setDisplacement(2.0);
 }
 
-void Car::setWheels(int size, std::string type)   {
-    objwheel1.setSize(size);
-    objwheel2.setSize(size);
-    objwheel3.setSize(size);
-    objwheel4.setSize(size);
+void Car::setWheels()   {
+    objWheel1.setSize(17);
+    objWheel2.setSize(17);
+    objWheel3.setSize(17);
+    objWheel4.setSize(17);
 
-    objwheel1.setType(type);
-    objwheel2.setType(type);
-    objwheel3.setType(type);
-    objwheel4.setType(type);
+    objWheel1.setType("kesarengas");
+    objWheel2.setType("kesarengas");
+    objWheel3.setType("kesarengas");
+    objWheel4.setType("kesarengas");
 }
 
 std::string Car::getModel() {
@@ -44,10 +46,10 @@ void Car::setBrand(std::string newBrand) {
 }
 
 void Car::printDetails()    {
-    std::cout<<"Auto :"<<brand<<" "<<model<<std::endl
-              <<"Moottori: "<<objEngine.getHorsepower()<<" hp "<<objEngine.getDisplacement()<< "L"<<std::endl
-              <<"Rengas 1:"<<objwheel1.getSize()<<" tuumaa, "<<objwheel1.getType()<<std::endl
-              <<"Rengas 2:"<<objwheel2.getSize()<<" tuumaa, "<<objwheel2.getType()<<std::endl
-              <<"Rengas 3:"<<objwheel3.getSize()<<" tuumaa, "<<objwheel3.getType()<<std::endl
-              <<"Rengas 4:"<<objwheel4.getSize()<<" tuumaa, "<<objwheel4.getType()<<std::endl;
+    std::cout<<"Auto :"<<" " <<model<<" "<<brand<<std::endl
+              <<"Moottori: "<<objEngine.getHorsepower()<<" hp, "<<objEngine.getDisplacement()<< "L"<<std::endl
+              <<"Rengas 1:"<<objWheel1.getSize()<<" tuumaa, "<<objWheel1.getType()<<std::endl
+              <<"Rengas 2:"<<objWheel2.getSize()<<" tuumaa, "<<objWheel2.getType()<<std::endl
+              <<"Rengas 3:"<<objWheel3.getSize()<<" tuumaa, "<<objWheel3.getType()<<std::endl
+              <<"Rengas 4:"<<objWheel4.getSize()<<" tuumaa, "<<objWheel4.getType()<<std::endl;
 }

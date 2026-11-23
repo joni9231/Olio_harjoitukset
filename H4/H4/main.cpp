@@ -3,11 +3,9 @@
 
 using namespace std;
 
-int main()
-{
-    Car newCar("toyota", "corolla");
-    newCar.setWheels(17, "kesarengas");
-    newCar.setEngine(150, 2.0);
+int main()  {
+    Car newCar("Toyota", "Corolla");
+    newCar.setWheels();
+    newCar.setEngine();
     newCar.printDetails();
-    return 0;
 }
