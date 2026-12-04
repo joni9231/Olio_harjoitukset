@@ -49,6 +49,7 @@ classDiagram
 
     trip *-- transport
 
-
-
 ```
+Screenshot suorituksesta:
+https://github.com/joni9231/Olio_harjoitukset/blob/main/Extra/screenshot.png
+
